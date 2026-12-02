@@ -1,0 +1,8 @@
+*.exe
+*.pdb
+*.obj
+*.ilk
+build/
+zig-out/
+.zig-cache/
+target/
